@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Django
+*.log
+
+# Static files
+staticfiles/
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
